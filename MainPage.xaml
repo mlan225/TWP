@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:model="clr-namespace:TWPApp.Models"
+             xmlns:viewModel="clr-namespace:TWPApp.ViewModels"
+             x:DataType="viewModel:MessageViewModel"
+             x:Class="TWPApp.MainPage">
+
+    <Grid>
+        <Image Aspect="AspectFill" Source="twp_home_background.png"/>
+
+        <!-- Button Area -->
+        <!-- Row 1 automatically sizes to fit the button (Auto) and aligns to the bottom -->
+        <Grid Grid.Row="1"
+                HorizontalOptions="Fill"
+                VerticalOptions="End"
+                Padding="40">
+
+            <Grid HorizontalOptions="End">
+                <Button HeightRequest="100"
+                        WidthRequest="100"
+                        CornerRadius="50"
+                        Command="{Binding GoToCreateMessagePageCommand}"/>
+            </Grid>
+        </Grid>
+    </Grid>
+</ContentPage>
