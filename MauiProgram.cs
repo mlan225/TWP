@@ -25,10 +25,12 @@ namespace TWPApp
             builder.Services.AddSingleton<MessageViewModel>();
             builder.Services.AddTransient<CreateMessageViewModel>();
             builder.Services.AddTransient<TemplateSelectViewModel>();
+            builder.Services.AddTransient<WordsSelectViewModel>();
 
             //Create a new service instance every time you load messageDetailsViewModel and DetailsPage. A new one for each Message
             builder.Services.AddTransient<CreateMessagePage>();
             builder.Services.AddTransient<TemplateSelectPage>();
+            builder.Services.AddTransient<WordSelectPage>();
 
 #if DEBUG
             builder.Logging.AddDebug();

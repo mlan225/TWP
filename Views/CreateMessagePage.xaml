@@ -33,7 +33,11 @@
 
                 <VerticalStackLayout Grid.Row="2">
                     <Label Text="Words" HorizontalOptions="Center"/>
-                    <Label Text="Input button selection" HorizontalOptions="Center"/>
+                    <Label Text="Input button selection" HorizontalOptions="Center">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding GoToWordSelectPageCommand}" />
+                        </Label.GestureRecognizers>
+                    </Label>
                 </VerticalStackLayout>
             </Grid>
             

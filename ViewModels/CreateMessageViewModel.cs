@@ -30,5 +30,12 @@ namespace TWPApp.ViewModels
             //Can create an interface to handle shell navigation and not do it directly in the viewmodel
             await Shell.Current.GoToAsync($"{nameof(TemplateSelectPage)}", true);
         }
+
+        [RelayCommand]
+        async Task GoToWordSelectPage()
+        {
+            //Can create an interface to handle shell navigation and not do it directly in the viewmodel
+            await Shell.Current.GoToAsync($"{nameof(WordSelectPage)}", true);
+        }
     }
 }
